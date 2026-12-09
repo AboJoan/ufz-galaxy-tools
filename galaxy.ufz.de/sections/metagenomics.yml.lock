@@ -8,6 +8,7 @@ tools:
   - 15dba9749732
   - 1d97ddbc3464
   - 37ab2cfedac4
+  - 8550c4b62403
   - 9053a39d7994
   tool_panel_section_id: metagenomics
   tool_panel_section_label: Metagenomics
@@ -275,6 +276,7 @@ tools:
   owner: iuc
   revisions:
   - 396cce609c04
+  - bf9938a283fa
   - eae7ee167917
   tool_panel_section_id: metagenomics
   tool_panel_section_label: Metagenomics
@@ -346,6 +348,7 @@ tools:
 - name: data_manager_kaiju
   owner: iuc
   revisions:
+  - 3a3c8f760060
   - d89783920192
   tool_panel_section_id: metagenomics
   tool_panel_section_label: Metagenomics
@@ -353,6 +356,7 @@ tools:
   owner: ufz
   revisions:
   - 8194a780bd81
+  - e8f45a853a18
   - ea20f51a3184
   tool_panel_section_id: metagenomics
   tool_panel_section_label: Metagenomics
@@ -363,6 +367,7 @@ tools:
   - 2c6f204ae1b9
   - 30d4702cdba6
   - 372361b7e1fd
+  - 7f7689a53f0a
   - 9902c85117a4
   - c2f471480624
   - cef09cb5eaff
@@ -378,6 +383,7 @@ tools:
   - 76b57044069d
   - 8165eab19456
   - 81ada02ffe46
+  - 9bc211a24285
   - a0c4b280e67c
   - cafcc13990ee
   - d730086e1432
@@ -407,6 +413,7 @@ tools:
   - 6efa06ffbac8
   - 8ea21f0669f1
   - 97ad0d817a45
+  - cd3703117381
   - d3f229458710
   - db58d5898fea
   tool_panel_section_id: metagenomics
@@ -463,6 +470,7 @@ tools:
   - 4d9445dff47b
   - 53691cc6af0f
   - 53a019316350
+  - 5693893ea4e6
   - 6501b5b33988
   - 65d52c693b8e
   - 7209f32a9e9d
@@ -479,6 +487,7 @@ tools:
   owner: iuc
   revisions:
   - cafea02ae3e0
+  - ec9709225559
   tool_panel_section_id: metagenomics
   tool_panel_section_label: Metagenomics
 - name: humann
@@ -798,6 +807,7 @@ tools:
   - 3b469e230e82
   - 3cc4a60615c0
   - 80254e412cde
+  - 924810daab61
   - ab1a9a932182
   - c3e2a0805600
   tool_panel_section_id: metagenomics
@@ -852,12 +862,14 @@ tools:
   revisions:
   - 965a49e82ed8
   - bf17977c003f
+  - ce6e7733152e
   tool_panel_section_id: metagenomics
   tool_panel_section_label: Metagenomics
 - name: phabox_contamination
   owner: ufz
   revisions:
   - 3f73568fafdc
+  - 848f0701fd8e
   - 94390e0d6791
   tool_panel_section_id: metagenomics
   tool_panel_section_label: Metagenomics
@@ -865,6 +877,7 @@ tools:
   owner: ufz
   revisions:
   - 14307de7bbab
+  - 7d773962457f
   - 9758bed53a38
   tool_panel_section_id: metagenomics
   tool_panel_section_label: Metagenomics
@@ -872,6 +885,7 @@ tools:
   owner: ufz
   revisions:
   - 049c32038e05
+  - 43c32509250d
   - e339c70fec63
   tool_panel_section_id: metagenomics
   tool_panel_section_label: Metagenomics
@@ -879,12 +893,14 @@ tools:
   owner: ufz
   revisions:
   - 724fcc6ee63b
+  - 986330643f5e
   - d0ebd3f37125
   tool_panel_section_id: metagenomics
   tool_panel_section_label: Metagenomics
 - name: phabox_phatyp
   owner: ufz
   revisions:
+  - 5d2b20d6778c
   - e12dacb1d3b1
   - eb22ba00cd4c
   tool_panel_section_id: metagenomics
@@ -894,11 +910,13 @@ tools:
   revisions:
   - 4844d9472fa6
   - f5dba8d92cf0
+  - fb91575f4bb1
   tool_panel_section_id: metagenomics
   tool_panel_section_label: Metagenomics
 - name: phabox_tree
   owner: ufz
   revisions:
+  - 2a7763632289
   - daaab891f936
   - ffeed1c58086
   tool_panel_section_id: metagenomics
@@ -906,6 +924,7 @@ tools:
 - name: phabox_votu
   owner: ufz
   revisions:
+  - 1156b8af60ff
   - e4bc6e141f01
   - f2f6dc0072ac
   tool_panel_section_id: metagenomics
@@ -928,6 +947,7 @@ tools:
 - name: semibin
   owner: iuc
   revisions:
+  - 05e819a6ad33
   - 0689d28fecdf
   - afee33334a63
   - bcb50c148f4b
@@ -951,12 +971,14 @@ tools:
   - 5e8ea336ead1
   - a72b974c98a2
   - c72b50829c03
+  - df699bc58313
   tool_panel_section_id: metagenomics
   tool_panel_section_label: Metagenomics
 - name: semibin_generate_cannot_links
   owner: iuc
   revisions:
   - 0950f4a5412c
+  - 25690785d69d
   - 416bfa61b640
   - a490494875c7
   - fd17362def4f
