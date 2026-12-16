@@ -7,12 +7,14 @@ tools:
   revisions:
   - 2f47a294ef49
   - 6034c3f3ecf0
+  - 61501ca24f5e
   tool_panel_section_id: amplicon_analysis
   tool_panel_section_label: Amplicon Analysis
 - name: picrust2_hsp
   owner: iuc
   revisions:
   - 3b133b8d578a
+  - 3c91845394cb
   - 6eafc1e01a8c
   - 84d4390cbd3a
   tool_panel_section_id: amplicon_analysis
@@ -22,6 +24,7 @@ tools:
   revisions:
   - 415cb5d91168
   - 709adbfcf308
+  - 741c50c6d49d
   tool_panel_section_id: amplicon_analysis
   tool_panel_section_label: Amplicon Analysis
 - name: picrust2_pathway_pipeline
@@ -29,6 +32,7 @@ tools:
   revisions:
   - 6077821e8ae7
   - 80c3d1d9559e
+  - bd2e4005cb5d
   - f53beb324696
   - fc95788aff90
   tool_panel_section_id: amplicon_analysis
@@ -38,6 +42,7 @@ tools:
   revisions:
   - 323e5669975a
   - 540aedfc81c7
+  - 6353d2cee8b9
   - d6bb2e3febda
   tool_panel_section_id: amplicon_analysis
   tool_panel_section_label: Amplicon Analysis
@@ -46,12 +51,14 @@ tools:
   revisions:
   - 680fb3eb574c
   - 73b56418e7f4
+  - 8aa649d6899c
   tool_panel_section_id: amplicon_analysis
   tool_panel_section_label: Amplicon Analysis
 - name: picrust2_shuffle_predictions
   owner: iuc
   revisions:
   - 677f3c8db525
+  - 6b8cc3170a1f
   - 881f2faa5fe7
   tool_panel_section_id: amplicon_analysis
   tool_panel_section_label: Amplicon Analysis
