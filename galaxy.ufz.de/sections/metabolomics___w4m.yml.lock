@@ -66,6 +66,7 @@ tools:
   owner: ethevenot
   revisions:
   - b6a6b4cc932a
+  - c2336d0d7e7c
   - e7c5811ec12f
   - f19a3307db9b
   tool_panel_section_id: metabolomics___w4m
@@ -80,6 +81,7 @@ tools:
 - name: generic_filter
   owner: melpetera
   revisions:
+  - 075649acfb31
   - 12cf1eed21f4
   - cfd7c4aa5c26
   tool_panel_section_id: metabolomics___w4m
@@ -87,6 +89,7 @@ tools:
 - name: heatmap
   owner: ethevenot
   revisions:
+  - 4d29b51a7b8a
   - a17fd6d6ef90
   - b1667c118127
   tool_panel_section_id: metabolomics___w4m
@@ -113,6 +116,7 @@ tools:
   - 12def6edac2f
   - 226fb89cacc4
   - 35b6fe4d481c
+  - 46de14e87afb
   - 6de175c1f6ef
   - 788a4bac4a11
   - 7faf9b2d83f6
@@ -130,6 +134,7 @@ tools:
 - name: nmr_bucketing
   owner: marie-tremblay-metatoul
   revisions:
+  - 4ab2a4870fa3
   - 4d5c06b46c2f
   tool_panel_section_id: metabolomics___w4m
   tool_panel_section_label: Metabolomics - W4M
@@ -205,6 +210,7 @@ tools:
   - 26d77e9ceb49
   - 3bc94c3abb28
   - 564d6ab0cf18
+  - 67347fd99805
   - 999f9db0ca2c
   - a8d866a71ba1
   - bb9ee352fce0
@@ -216,6 +222,7 @@ tools:
 - name: xcms_group
   owner: lecorguille
   revisions:
+  - 001362448184
   - 0d05d0458376
   - 13558e8a4778
   - 2b676d5eb848
@@ -236,6 +243,7 @@ tools:
   - 3a5204f14fff
   - 58b5a4b6e1da
   - 5bd125a3f3b0
+  - 6ba2de9e23e4
   - 6d475a389abc
   - 8372531e6c92
   - a301f001835c
@@ -248,6 +256,7 @@ tools:
   - 024974037c4e
   - 0cab69429e1e
   - 271c9d5f0d10
+  - 862486c05c22
   - 8846a03995d3
   - 9291271ec4d9
   - c8bef8f6a1cb
@@ -267,6 +276,7 @@ tools:
   - ba20f926a460
   - c914743e3f2f
   - d2b82d89f848
+  - d61922fea2c7
   - e4e0254a3c0a
   - faf4a6b67304
   tool_panel_section_id: metabolomics___w4m
@@ -275,6 +285,7 @@ tools:
   owner: lecorguille
   revisions:
   - 018a9771de28
+  - 0fdc86c33ad2
   - 1ae878634ab3
   - 2a2850fdf29e
   - 444e3ed135e3
@@ -299,6 +310,7 @@ tools:
   - 793f87231d49
   - 9eebe9690ced
   - b02d1992a43a
+  - c316e0f49506
   - eb15a3841da4
   - f5d51091cf84
   tool_panel_section_id: metabolomics___w4m

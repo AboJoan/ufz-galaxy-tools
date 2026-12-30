@@ -5,6 +5,7 @@ tools:
 - name: biotransformer
   owner: recetox
   revisions:
+  - 06c09b3bdfed
   - 0b86600b715e
   - 0f1b15d51801
   - 200c5c982dba
@@ -425,6 +426,7 @@ tools:
   revisions:
   - 0a9f3bcf620b
   - 29fc1af350f5
+  - 9d0582c00c65
   - a48a1c23257c
   - d1f44632f206
   - e7eff0c9baa3
@@ -489,6 +491,7 @@ tools:
   - dbbedb14b44c
   - e424fa636281
   - e9fa79966366
+  - f2361e7d0b31
   tool_panel_section_id: exposomics___recetox
   tool_panel_section_label: Exposomics - recetox
 - name: xtb_molecular_optimization
